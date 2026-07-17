@@ -1,0 +1,27 @@
+header{
+    width: 100%;
+    background: #2e7d32;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+h1{
+    font-size: 18px;
+    font-weight: bold;
+}
+.menutoggle{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}
+@media(max-width:800px){
+    .menutoggle{
+        display: block;
+    }
+}

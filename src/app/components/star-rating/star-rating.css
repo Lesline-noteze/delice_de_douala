@@ -1,0 +1,25 @@
+.stars{
+    display:flex;
+    justify-content: center;
+    margin: 15px 0;
+    gap:6px;
+}
+
+span{
+    font-size:35px;
+    color:#d3d3d3;
+    cursor:pointer;
+    transition:.2s;
+}
+
+span:hover{
+    transform:scale(1.2);
+}
+
+.filled{
+    color:gold;
+}
+p{
+    text-align: center;
+    font-weight: bold;
+}

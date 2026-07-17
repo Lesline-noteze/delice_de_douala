@@ -1,0 +1,12 @@
+<div class="restaurant-grid">
+
+    @for (restaurant of restaurants(); track restaurant.id) {
+
+        <app-restaurantcard
+            [restaurant]="restaurant"
+            (restaurantRated)="restaurantRated.emit($event)" >  >
+        </app-restaurantcard>
+
+    }
+
+</div>

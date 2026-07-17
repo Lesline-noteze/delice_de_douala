@@ -1,0 +1,15 @@
+<div class="stars">
+
+    @for(star of stars; track star){
+
+        <span
+            (click)="rate(star)"
+            [class.filled]="star <= currentRating()">
+
+            ★ 
+        </span>
+    }
+
+</div>
+<p>({{currentRating()}}/5)</p>
+

@@ -1,0 +1,14 @@
+<div class="card">
+
+    <h2>{{ restaurant().name }}</h2>
+
+    <p>{{ restaurant().district }}</p>
+
+    <p>{{ restaurant().specialty }}</p>
+
+    <app-star-rating
+        [currentRating]="restaurant().currentRating"
+        (ratingChanged)="onRatingChanged($event)">
+    </app-star-rating>
+
+</div>
