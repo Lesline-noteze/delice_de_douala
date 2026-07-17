@@ -1,11 +1,10 @@
 import { Component ,input,output} from '@angular/core';
 import { Restaurantcard} from '../restaurantcard/restaurantcard';
-import { StarRating } from '../star-rating/star-rating';
 import { restaurant } from '../../models/restaurant';
 
 @Component({
   selector: 'app-restaurantlist',
-  imports: [StarRating,Restaurantcard],
+  imports: [Restaurantcard],
   templateUrl: './restaurantlist.html',
   styleUrl: './restaurantlist.css',
 })
