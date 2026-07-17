@@ -1,10 +1,10 @@
 {
-    "buildCommand":"npm run build",
-    "outputDirectory":"dist/delice-de-doula/browser",
-    "rewrites":[
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist/delice-de-douala/browser",
+    "rewrites": [
         {
-            "source":"/(.*)",
-            "destination":"/index.html"
+            "source": "/(.*)",
+            "destination": "/index.html"
         }
     ]
 }
