@@ -1,0 +1,130 @@
+/* Titre principal */
+h1 {
+  text-align: center;
+  color: #2d4a3e;
+  margin: 25px 0 10px;
+  font-size: 32px;
+}
+
+h2 {
+  color: #2d4a3e;
+  margin: 20px 0;
+  text-align: center;
+}
+
+
+/* Plat du jour */
+.carte-plat {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.carte-plat:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.carte-plat h3,
+.carte-plat h2 {
+  color: #e67e22;
+  margin-bottom: 15px;
+}
+
+
+.carte-plat p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #555;
+}
+
+
+.carte-plat strong {
+  color: #2d4a3e;
+}
+
+
+/* Disponibilité */
+span {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 20px;
+  background-color: #f1f1f1;
+  font-weight: bold;
+}
+
+
+/* Séparation */
+hr {
+  border: none;
+  height: 2px;
+  background: #ddd;
+  margin: 35px 0;
+}
+
+
+/* Boutons catégories */
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+
+.categories button {
+  background-color: #2d4a3e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+
+.categories button:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+
+/* Liste des plats */
+.liste-plats {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+
+/* Message chargement / erreur */
+p {
+  text-align: center;
+}
+
+
+/* Responsive */
+@media(max-width:600px){
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .categories button {
+    width: 100%;
+  }
+
+  .carte-plat {
+    padding: 15px;
+  }
+
+}

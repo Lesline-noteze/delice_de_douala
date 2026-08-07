@@ -9,7 +9,7 @@ import { Component, input } from '@angular/core';
 })
 export class Header {
 
-  ratedCount = input.required<number>();
+  ratedCount = input<number>();
   menutoggle = false;
   toggle(){
 

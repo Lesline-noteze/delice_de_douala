@@ -1,0 +1,72 @@
+[
+  {
+    "id": "d1",
+    "nom": "Ndolè aux crevettes",
+    "prix": 3500,
+    "categorie": "Plats",
+    "disponible": true
+  },
+  {
+    "id": "d2",
+    "nom": "Poulet DG",
+    "prix": 4000,
+    "categorie": "Plats",
+    "disponible": true
+  },
+  {
+    "id": "d3",
+    "nom": "Poisson braisé + miondo",
+    "prix": 3000,
+    "categorie": "Grillades",
+    "disponible": true
+  },
+  {
+    "id": "d4",
+    "nom": "Poulet braisé",
+    "prix": 3500,
+    "categorie": "Grillades",
+    "disponible": true
+  },
+  {
+    "id": "d5",
+    "nom": "Brochettes de bœuf",
+    "prix": 2500,
+    "categorie": "Grillades",
+    "disponible": true
+  },
+  {
+    "id": "d6",
+    "nom": "Légumes sautés",
+    "prix": 2200,
+    "categorie": "Végétarien",
+    "disponible": true
+  },
+  {
+    "id": "d7",
+    "nom": "Salade composée",
+    "prix": 1800,
+    "categorie": "Végétarien",
+    "disponible": true
+  },
+  {
+    "id": "d8",
+    "nom": "Jus de bissap",
+    "prix": 1000,
+    "categorie": "Boisson",
+    "disponible": true
+  },
+  {
+    "id": "d9",
+    "nom": "Jus de gingembre",
+    "prix": 1200,
+    "categorie": "Boisson",
+    "disponible": true
+  },
+  {
+    "id": "d10",
+    "nom": "Eau minérale",
+    "prix": 500,
+    "categorie": "Boisson",
+    "disponible": true
+  }
+]

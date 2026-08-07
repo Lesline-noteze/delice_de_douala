@@ -3,11 +3,12 @@ import { RouterOutlet } from '@angular/router';
 import { restaurant } from './models/restaurant';
 import { Header } from './components/header/header';
 import { Restaurantlist } from './components/restaurantlist/restaurantlist';
+import { Cart } from './components/cart/cart';
 
 
 @Component({
   selector: 'app-root',
-  imports: [Header, Restaurantlist],
+  imports: [Header, Restaurantlist,Cart],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

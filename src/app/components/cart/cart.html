@@ -1,0 +1,126 @@
+
+<h2>🍽️ Plat du jour</h2>
+
+@if (platDuJour()) {
+
+<div class="carte-plat">
+
+    <h3>{{ platDuJour()?.nom }}</h3>
+
+    <p>
+        <strong>Catégorie :</strong>
+        {{ platDuJour()?.categorie }}
+    </p>
+
+    <p>
+        <strong>Prix :</strong>
+        {{ platDuJour()?.prix | currency:'XAF':'symbol':'1.0-0' }}
+    </p>
+
+    <p>
+
+        @if (platDuJour()?.disponible) {
+
+            <span>✅ Disponible</span>
+
+        } @else {
+
+            <span>❌ Indisponible</span>
+
+        }
+
+    </p>
+
+</div>
+
+}
+
+<hr>
+
+
+
+<h1>{{ restaurantName }}</h1>
+
+<h2>Notre Menu</h2>
+
+<div class="categories">
+
+    <button (click)="categorieSelectionnee.set('Toutes')">
+        Toutes
+    </button>
+
+    <button (click)="categorieSelectionnee.set('Plats')">
+        Plats
+    </button>
+
+    <button (click)="categorieSelectionnee.set('Grillades')">
+        Grillades
+    </button>
+
+    <button (click)="categorieSelectionnee.set('Végétarien')">
+        Végétarien
+    </button>
+
+    <button (click)="categorieSelectionnee.set('Boisson')">
+        Boissons
+    </button>
+
+</div>
+
+@if(menuService.menu.isLoading()){
+
+    <p>Chargement du menu...</p>
+
+}@else if(menuService.menu.error()){
+
+    <p>Impossible de charger les plats.</p>
+
+}@else{
+
+    @if(platsFiltres().length > 0){
+
+        <div class="liste-plats">
+
+            @for(plat of platsFiltres(); track plat.id){
+
+                <div class="carte-plat">
+
+                    <h2>{{ plat.nom }}</h2>
+
+                    <p>
+                        <strong>Catégorie :</strong>
+                        {{ plat.categorie }}
+                    </p>
+
+                    <p>
+                        <strong>Prix :</strong>
+                        {{ plat.prix | currency:'XAF':'symbol':'1.0-0' }}
+                    </p>
+
+                    <p>
+
+                        @if(plat.disponible){
+
+                            <span>✅ Disponible</span>
+
+                        }@else{
+
+                            <span>❌ Indisponible</span>
+
+                        }
+
+                    </p>
+
+                </div>
+
+            }
+
+        </div>
+
+    }@else{
+
+        <p>Aucun plat ne correspond à cette catégorie.</p>
+
+    }
+
+}
