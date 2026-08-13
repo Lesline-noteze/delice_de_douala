@@ -15,12 +15,13 @@ header {
 
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
 
-  position: relative;
-  z-index: 100;
+  /* Header fixe */
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  z-index: 1000;
 }
-
-
-
 
 .header-logo {
   display: flex;
@@ -44,7 +45,6 @@ header {
   color: #D4A24C;
 }
 
-
 nav {
   display: flex;
   align-items: center;
@@ -67,7 +67,6 @@ nav a {
   transition: color 0.3s ease;
 }
 
-
 nav a::after {
   content: "";
 
@@ -84,16 +83,13 @@ nav a::after {
   transition: width 0.3s ease;
 }
 
-
 nav a:hover {
   color: #D4A24C;
 }
 
-
 nav a:hover::after {
   width: 100%;
 }
-
 
 .menutoggle {
   display: none;
@@ -109,6 +105,10 @@ nav a:hover::after {
 }
 
 
+/* =========================
+   TABLETTE / MOBILE
+========================= */
+
 @media (max-width: 800px) {
 
   header {
@@ -123,11 +123,9 @@ nav a:hover::after {
     font-size: 11px;
   }
 
-
   .menutoggle {
     display: block;
   }
-
 
   nav {
     display: none;
@@ -141,7 +139,7 @@ nav a:hover::after {
 
     padding: 20px 0;
 
-    background: #2d4a3e;
+    background: #3B2416;
 
     flex-direction: column;
 
@@ -150,14 +148,11 @@ nav a:hover::after {
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
   }
 
-
   nav.menu-ouvert {
     display: flex;
   }
 
-
   nav a {
     font-size: 16px;
   }
-
 }

@@ -1,6 +1,6 @@
-
-import { Component, input } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { RestaurantService } from '../../services/restaurant';
 
 @Component({
   selector: 'app-header',
@@ -11,13 +11,13 @@ import { RouterLink } from '@angular/router';
 })
 export class Header {
 
-  ratedCount = input<number>(0);
+  private restaurantService = inject(RestaurantService);
+
+  ratedCount = this.restaurantService.ratedCount;
 
   menutoggle = false;
 
   toggle() {
     this.menutoggle = !this.menutoggle;
   }
-
 }
-

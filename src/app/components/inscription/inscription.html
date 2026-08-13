@@ -1,0 +1,27 @@
+<form action="" class="inscription" (ngSubmit)="soumettre()">
+    <h1>FORMULAIRE D'INSCRIPTION</h1>
+    <div class="bloc">
+        <label>FirstName </label>
+    <input [(ngModel)]="user.firstName" name="firstName">
+    </div>
+    <div class="bloc">
+        <label>LastName </label>
+    <input [(ngModel)]="user.lastName" name="lastName">
+    </div>
+   <div class="bloc">
+     <label>Email </label>
+    <input type="email" [(ngModel)]="user.email" name="email">
+   </div>
+   <div class="bloc">
+     <label>password</label>
+    <input type="password" name="password" [(ngModel)]="user.password">
+   </div>
+   <div class="bloc">
+     <label>Confirmer</label>
+    <input type="password" [(ngModel)]="confirm" name="confirm">
+   </div>
+    <button type="submit" [disabled]="!passwordv"  >Envoyer</button>
+   
+
+</form>
+ <pre>{{user |json}}</pre>

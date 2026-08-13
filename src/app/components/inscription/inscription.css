@@ -1,0 +1,66 @@
+form {
+    max-width: 500px;
+    margin: auto;
+    height: 500px;
+    background: #FFFFFF;
+    border-radius: 10px;
+
+}
+
+.inscription {
+  display: grid;
+}
+
+h1 {
+    color: #333333;
+    text-align: center;
+}
+
+label {
+    font-weight: lighter;
+    font-size: 1, 5rem;
+    margin: 25px;
+    color: #555555;
+}
+
+input {
+    width: 50%;
+    height: 25px;
+    border-radius: 5px;
+    border-color: #D9D9D9;
+}
+
+button {
+    width: 180px;
+    padding: 12px;
+    display: block;
+    margin: 20px auto;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #E65100;
+}
+
+button:disabled {
+    background: #BDBDBD;
+}
+
+@media (max-width: 550px) {
+    form{
+        height: auto;
+    }
+    input{
+        width: 100%;
+    }
+
+    .bloc {
+        display: grid;
+        justify-content: center;
+        align-items: center;
+    }
+}

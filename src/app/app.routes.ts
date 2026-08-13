@@ -1,9 +1,8 @@
-
 import { Routes } from '@angular/router';
+import { Connexion } from './components/connexion/connexion';
 
 import { Accueil } from './components/accuei/accuei';
 import { Restaurantlist } from './components/restaurantlist/restaurantlist';
-
 import { DetailPlat } from './components/detail-plat/detail-plat';
 
 export const routes: Routes = [
@@ -18,17 +17,17 @@ export const routes: Routes = [
     component: Restaurantlist
   },
 
- 
-
   {
     path: 'plats/:id',
     component: DetailPlat
   },
 
   {
-    path: '**',
-    redirectTo: ''
+   path:'connexion',
+   component: Connexion
   }
 
 ];
+   
+  
 
