@@ -1,0 +1,61 @@
+@if (plat()) {
+
+  <div class="modal-overlay" (click)="fermer()">
+
+    <div class="detail-plat" (click)="$event.stopPropagation()">
+
+      <button class="btn-close" (click)="fermer()">
+        ✕
+      </button>
+
+      <img
+        [src]="'assets/' + plat()?.image"
+        [alt]="plat()?.nom"
+      >
+
+      <h1>{{ plat()?.nom }}</h1>
+
+      <div class="information">
+
+        <p>
+          <strong>Catégorie :</strong>
+          {{ plat()?.categorie }}
+        </p>
+
+        <p>
+          <strong>Prix :</strong>
+          {{ plat()?.prix | currency:'XAF':'symbol':'1.0-0' }}
+        </p>
+
+        <p>
+          <strong>Disponibilité :</strong>
+
+          @if (plat()?.disponible) {
+
+            <span class="disponible">
+              ✅ Disponible
+            </span>
+
+          } @else {
+
+            <span class="epuise">
+              ❌ Épuisé
+            </span>
+
+          }
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+} @else {
+
+  <p class="introuvable">
+    Plat introuvable.
+  </p>
+
+}

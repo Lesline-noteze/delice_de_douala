@@ -4,11 +4,13 @@ import { restaurant } from './models/restaurant';
 import { Header } from './components/header/header';
 import { Restaurantlist } from './components/restaurantlist/restaurantlist';
 import { Cart } from './components/cart/cart';
+import { Hero } from './components/hero/hero';
+import { Accueil } from './components/accuei/accuei';
 
 
 @Component({
   selector: 'app-root',
-  imports: [Header, Restaurantlist,Cart],
+  imports: [Header, Restaurantlist,Accueil,  RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

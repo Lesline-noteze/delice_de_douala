@@ -4,69 +4,79 @@
     "nom": "Ndolè aux crevettes",
     "prix": 3500,
     "categorie": "Plats",
-    "disponible": true
+    "disponible": true,
+    "image":"ndole.jpeg"
   },
   {
     "id": "d2",
     "nom": "Poulet DG",
     "prix": 4000,
     "categorie": "Plats",
-    "disponible": true
+    "disponible": true,
+    "image":"dg.jpeg"
   },
   {
     "id": "d3",
     "nom": "Poisson braisé + miondo",
     "prix": 3000,
     "categorie": "Grillades",
-    "disponible": true
+    "disponible": true,
+    "image":"poisson.jpeg"
   },
   {
     "id": "d4",
     "nom": "Poulet braisé",
     "prix": 3500,
     "categorie": "Grillades",
-    "disponible": true
+    "disponible": true,
+    "image":"poulet.jpeg"
   },
   {
     "id": "d5",
     "nom": "Brochettes de bœuf",
     "prix": 2500,
     "categorie": "Grillades",
-    "disponible": true
+    "disponible": true,
+    "image":"brochette.jpeg"
   },
   {
     "id": "d6",
     "nom": "Légumes sautés",
     "prix": 2200,
     "categorie": "Végétarien",
-    "disponible": true
+    "disponible": true,
+    "image":"legume.jpeg"
   },
   {
     "id": "d7",
     "nom": "Salade composée",
     "prix": 1800,
     "categorie": "Végétarien",
-    "disponible": true
+    "disponible": true,
+    "image":"salade.jpeg"
   },
   {
     "id": "d8",
     "nom": "Jus de bissap",
     "prix": 1000,
     "categorie": "Boisson",
-    "disponible": true
+    "disponible": true,
+    "image":"bissap.jpeg"
   },
   {
     "id": "d9",
     "nom": "Jus de gingembre",
     "prix": 1200,
     "categorie": "Boisson",
-    "disponible": true
+    "disponible": true,
+    "image":"gingimbre.jpeg"
   },
   {
     "id": "d10",
     "nom": "Eau minérale",
     "prix": 500,
     "categorie": "Boisson",
-    "disponible": true
+    "disponible": true,
+    "image":"eau.jpeg"
   }
 ]

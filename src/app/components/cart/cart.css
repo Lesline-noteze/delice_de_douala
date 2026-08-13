@@ -1,4 +1,4 @@
-/* Titre principal */
+
 h1 {
   text-align: center;
   color: #2d4a3e;
@@ -11,15 +11,22 @@ h2 {
   margin: 20px 0;
   text-align: center;
 }
+.carte-plat img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
 
-
-/* Plat du jour */
 .carte-plat {
   background: white;
   border-radius: 18px;
   padding: 20px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  height: auto;
   transition: 0.3s ease;
+  cursor: pointer;
 }
 
 .carte-plat:hover {
@@ -27,6 +34,12 @@ h2 {
   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
+.plat-du-jour {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+  cursor: default;
+}
 
 .carte-plat h3,
 .carte-plat h2 {
@@ -34,20 +47,16 @@ h2 {
   margin-bottom: 15px;
 }
 
-
 .carte-plat p {
   font-size: 16px;
   margin: 10px 0;
   color: #555;
 }
 
-
 .carte-plat strong {
   color: #2d4a3e;
 }
 
-
-/* Disponibilité */
 span {
   display: inline-block;
   padding: 7px 15px;
@@ -56,8 +65,11 @@ span {
   font-weight: bold;
 }
 
+.epuise {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
 
-/* Séparation */
 hr {
   border: none;
   height: 2px;
@@ -65,8 +77,6 @@ hr {
   margin: 35px 0;
 }
 
-
-/* Boutons catégories */
 .categories {
   display: flex;
   justify-content: center;
@@ -74,7 +84,6 @@ hr {
   gap: 15px;
   margin: 25px 0;
 }
-
 
 .categories button {
   background-color: #2d4a3e;
@@ -87,14 +96,24 @@ hr {
   transition: 0.3s;
 }
 
-
 .categories button:hover {
   background-color: #e67e22;
   transform: scale(1.05);
 }
 
+.plat-indisponible {
+  opacity: 0.5;
+  filter: grayscale(100%);
+}
 
-/* Liste des plats */
+.badge-epuise {
+  background-color: #d32f2f;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
 .liste-plats {
   width: 90%;
   max-width: 1200px;
@@ -105,15 +124,39 @@ hr {
   gap: 25px;
 }
 
+input {
+  display: block;
+  width: 90%;
+  max-width: 500px;
+  margin: 25px auto 15px;
+  padding: 14px 20px;
 
-/* Message chargement / erreur */
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  outline: none;
+
+  font-size: 16px;
+  color: #333;
+  background-color: white;
+
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:focus {
+  border-color: #2d4a3e;
+  box-shadow: 0 0 0 3px rgba(45, 74, 62, 0.1);
+}
+
 p {
   text-align: center;
 }
 
-
-/* Responsive */
-@media(max-width:600px){
+@media(max-width:600px) {
 
   h1 {
     font-size: 25px;
@@ -128,3 +171,4 @@ p {
   }
 
 }
+

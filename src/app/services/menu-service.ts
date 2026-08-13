@@ -1,3 +1,4 @@
+
 import { Injectable } from '@angular/core';
 import { environment } from '../../environments/environment';
 import { httpResource } from '@angular/common/http';
@@ -8,8 +9,9 @@ import { plat } from '../models/plat';
 })
 export class MenuService {
 
- readonly menu = httpResource<plat[]>(() =>
-  `${environment.serverUrl}/plats.json`
-);
+  readonly menu = httpResource<plat[]>(() =>
+    `${environment.serverUrl}/plats.json`
+  );
 
 }
+

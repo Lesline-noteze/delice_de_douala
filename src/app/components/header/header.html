@@ -1,12 +1,36 @@
 <header>
 
-<h1>Délices de Douala</h1>
+  <div class="header-logo">
+    <h1>Délices de Douala</h1>
 
-<p>
+    <p>
+      ★ {{ ratedCount() }} / 6 restaurants notés
+    </p>
+  </div>
 
-★ {{ ratedCount() }} / 6 restaurants notés
+  <nav [class.menu-ouvert]="menutoggle">
 
-</p>
- <button class="menutoggle" (click)="toggle()">☰</button>
+    <a routerLink="/" (click)="menutoggle = false">
+      Accueil
+    </a>
+
+    <a routerLink="/restaurants" (click)="menutoggle = false">
+      Restaurants
+    </a>
+
+    <a routerLink="/connexion" (click)="menutoggle = false">
+      Connexion
+    </a>
+
+  </nav>
+
+  <button
+    class="menutoggle"
+    (click)="toggle()"
+    aria-label="Ouvrir le menu">
+
+    ☰
+
+  </button>
 
 </header>

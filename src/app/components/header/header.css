@@ -1,27 +1,163 @@
-header{
-    width: 100%;
-    background: #2e7d32;
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+header {
+  width: 100%;
+  min-height: 75px;
+
+  background: #3B2416;
+  color: white;
+
+  padding: 15px 6%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+
+  position: relative;
+  z-index: 100;
 }
-h1{
-    font-size: 18px;
-    font-weight: bold;
+
+
+
+
+.header-logo {
+  display: flex;
+  flex-direction: column;
 }
-.menutoggle{
+
+.header-logo h1 {
+  margin: 0;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  color: #FFF8EE;
+}
+
+.header-logo p {
+  margin: 4px 0 0;
+
+  font-size: 13px;
+
+  color: #D4A24C;
+}
+
+
+nav {
+  display: flex;
+  align-items: center;
+
+  gap: 35px;
+}
+
+nav a {
+  position: relative;
+
+  color: #FFF8EE;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  padding: 8px 0;
+
+  transition: color 0.3s ease;
+}
+
+
+nav a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: #D4A24C;
+
+  transition: width 0.3s ease;
+}
+
+
+nav a:hover {
+  color: #D4A24C;
+}
+
+
+nav a:hover::after {
+  width: 100%;
+}
+
+
+.menutoggle {
+  display: none;
+
+  background: transparent;
+  border: none;
+
+  color: #FFF8EE;
+
+  font-size: 28px;
+
+  cursor: pointer;
+}
+
+
+@media (max-width: 800px) {
+
+  header {
+    padding: 14px 5%;
+  }
+
+  .header-logo h1 {
+    font-size: 20px;
+  }
+
+  .header-logo p {
+    font-size: 11px;
+  }
+
+
+  .menutoggle {
+    display: block;
+  }
+
+
+  nav {
     display: none;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 2rem;
-    font-weight: bold;
-}
-@media(max-width:800px){
-    .menutoggle{
-        display: block;
-    }
+
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    padding: 20px 0;
+
+    background: #2d4a3e;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+  }
+
+
+  nav.menu-ouvert {
+    display: flex;
+  }
+
+
+  nav a {
+    font-size: 16px;
+  }
+
 }

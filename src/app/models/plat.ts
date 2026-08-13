@@ -1,7 +1,10 @@
+
 export interface plat {
-    id:Number;
-    nom:String;
-    prix:string;
-    categorie:String;
-    disponible:Boolean;
+  id: string;
+  nom: string;
+  prix: number;
+  categorie: string;
+  disponible: boolean;
+  image:string,
 }
+

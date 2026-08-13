@@ -1,18 +1,23 @@
+
 import { Component, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './header.html',
   styleUrl: './header.css'
 })
 export class Header {
 
-  ratedCount = input<number>();
-  menutoggle = false;
-  toggle(){
+  ratedCount = input<number>(0);
 
-    this.menutoggle=!this.menutoggle;
+  menutoggle = false;
+
+  toggle() {
+    this.menutoggle = !this.menutoggle;
   }
-  }
+
+}
+
