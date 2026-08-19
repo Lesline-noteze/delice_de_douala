@@ -9,7 +9,6 @@
 
   box-sizing: border-box;
 
-  /* background: #FFF8EE; */
 }
 
 .connexion {
@@ -70,7 +69,6 @@
 }
 
 .bloc input:focus {
-  /* border-color: #D4A24C; */
 
   box-shadow: 0 0 0 3px rgba(212, 162, 76, 0.15);
 }

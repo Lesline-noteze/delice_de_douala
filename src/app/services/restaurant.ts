@@ -12,42 +12,48 @@ export class RestaurantService {
       name: 'Le Caléo Doré',
       district: 'Akwa',
       specialty: 'Ndolè aux crevettes',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r1.jpg'
     },
     {
       id: 2,
       name: 'Chez Madame Ngono',
       district: 'Bonapriso',
       specialty: 'Eru aux pieds de bœuf',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r2.jpg'
     },
     {
       id: 3,
       name: 'La Fourchette Camerounaise',
       district: 'Bonanjo',
       specialty: 'Poulet DG',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r3.jpg'
     },
     {
       id: 4,
       name: 'Saveur du Wouri',
       district: 'Bonamoussadi',
       specialty: 'Poisson braisé',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r4.jpg'
     },
     {
       id: 5,
       name: "L'Akwa Gourmand",
       district: 'Akwa',
       specialty: 'Bobolo et sauce arachide',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r5.jpg'
     },
     {
       id: 6,
       name: 'Le Royal de Bali',
       district: 'Bali',
       specialty: 'Koki et plantain',
-      currentRating: 0
+      currentRating: 0,
+      imageUrl: 'assets/images/r6.jpg'
     }
   ]);
 

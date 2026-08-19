@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { User } from '../../models/user';
+import { RouterLink, RouterOutlet } from "@angular/router";
 
 @Component({
   selector: 'app-connexion',
   standalone: true,
-  imports: [FormsModule],
+  imports: [FormsModule, RouterLink, RouterOutlet],
   templateUrl: './connexion.html',
   styleUrl: './connexion.css',
 })

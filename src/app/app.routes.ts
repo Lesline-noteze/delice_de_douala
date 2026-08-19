@@ -4,6 +4,7 @@ import { Connexion } from './components/connexion/connexion';
 import { Accueil } from './components/accuei/accuei';
 import { Restaurantlist } from './components/restaurantlist/restaurantlist';
 import { DetailPlat } from './components/detail-plat/detail-plat';
+import { Inscription } from './components/inscription/inscription';
 
 export const routes: Routes = [
 
@@ -25,6 +26,10 @@ export const routes: Routes = [
   {
    path:'connexion',
    component: Connexion
+  },
+   {
+   path:'inscription',
+   component: Inscription
   }
 
 ];
